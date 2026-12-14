@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Little Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="#explore" class="logo"> 🌍 Little Explorer </a>
+
+      <nav class="main-nav">
+        <a href="#explore" class="active">Home</a>
+        <a href="#attractions">Destinations</a>
+        <a href="#travel-tips">Travel Tips</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <a href="#attractions" class="header-button"> ✈ Get Inspired </a>
+    </header>
+    <main>
+      <section class="hero" id="explore">
+        <img
+          src="images/HERO FAMILY.jpg"
+          alt="A family walking at a sand beach"
+          class="hero-background"
+        />
+        <div class="hero-content">
+          <div class="hero-decorations">
+            <span class="hero-plane">✈️</span>
+            <span class="hero-cloud cloud-one">☁️</span>
+            <span class="hero-cloud cloud-two">☁️</span>
+          </div>
+          <div class="hero-text">
+            <p class="hero-label">Family adventures</p>
+
+            <h1>Big adventures start together.</h1>
+
+            <p>
+              Little Explorer is a place to discover amazing destinations and
+              create unforgettable memories with your loved ones.
+            </p>
+            <a href="#attractions" class="hero-button"> Start Exploring → </a>
+          </div>
+
+          <div class="search-card">
+            <div class="weather-icon">🌤️</div>
+            <h3>Weather information</h3>
+
+            <form>
+              <label for="destination">Enter a destination city</label>
+              <input
+                type="text"
+                id="destination"
+                name="destination"
+                placeholder="Enter a city..."
+              />
+              <button type="submit">Check Weather</button>
+            </form>
+
+            <div id="weather-result">
+              <h3>Current local weather</h3>
+              <p id="city-name"></p>
+              <p id="temperature"></p>
+              <p id="wind-speed"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="attractions" id="attractions">
+        <div class="section-heading">
+          <p>Explore together</p>
+          <h2>Discover family-friendly attractions</h2>
+          <p>Find exciting places to explore with your loved ones</p>
+        </div>
+        <div class="attraction-grid">
+          <div class="attraction-card">
+            <div class="attraction-image">
+              <img src="images/uganda-museum.jpg" alt="Uganda Museum" />
+            </div>
+
+            <div class="attraction-info">
+              <h3>Uganda Museum</h3>
+              <p>Discover Uganda's history, culture and traditions.</p>
+              <p class="attraction-location">Kampala, Uganda</p>
+              <a href="#">Discover more</a>
+            </div>
+          </div>
+
+          <div class="attraction-card">
+            <div class="attraction-image">
+              <img src="images/kasubi-tombs.jpg" alt="Kasubi Tombs" />
+            </div>
+
+            <div class="attraction-info">
+              <h3>Kasubi Tombs</h3>
+              <p>
+                Explore an important part of Buganda's history and cultural
+                heritage.
+              </p>
+              <p class="attraction-location">Kampala, Uganda</p>
+              <a href="#">Discover more</a>
+            </div>
+          </div>
+
+          <div class="attraction-card">
+            <div class="attraction-image">
+              <img
+                src="images/entebbe-gardens.jpg"
+                alt="Entebbe Botanical Gardens"
+              />
+            </div>
+
+            <div class="attraction-info">
+              <h3>Entebbe Botanical Gardens</h3>
+              <p>
+                Enjoy beautiful tropical plants, wildlife and peaceful walks
+                beside Lake Victoria.
+              </p>
+              <p class="attraction-location">Entebbe, Uganda</p>
+              <a href="#">Discover more</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="travel-tips" id="travel-tips">
+        <div class="section-heading">
+          <p>Travel smarter together</p>
+          <h2>Family Travel Tips</h2>
+          <p>Simple ideas to make every family adventure easier.</p>
+        </div>
+
+        <div class="tips-grid">
+          <div class="tip-card">
+            <h3>🎒 Pack Smart</h3>
+            <p>Prepare a checklist and pack essential items for everyone.</p>
+          </div>
+
+          <div class="tip-card">
+            <h3>☀️ Check the Weather</h3>
+            <p>Check the local weather before leaving for your adventure.</p>
+          </div>
+
+          <div class="tip-card">
+            <h3>📍 Plan Ahead</h3>
+            <p>
+              Research family-friendly attractions and activities before
+              travelling.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="section-heading">
+          <p>Our story</p>
+          <h2>About Little Explorer</h2>
+        </div>
+
+        <p>
+          Little Explorer is all about discovering the world together. We
+          inspire families to explore new destinations, enjoy meaningful
+          experiences and create unforgettable memories.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 Little Explorer. All rights reserved.</p>
+      <p>Making family adventures unforgettable.</p>
+    </footer>
+  </body>
+</html>
